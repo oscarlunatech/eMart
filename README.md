@@ -2,7 +2,7 @@
 A simple shopping website with a warehouse component. Good database design, horrible for security.
 
 
-This project was for my Database class. Its a simple Java based website that uses oracle cloud database. It's desgined with at lease 1 Normal Form..
+This project was for my Database class. Its a simple Java based website that uses oracle cloud database. It's desgined with at lease 1 Normal Form...
 
 
 It's actually 2 websites. A shopping website on port 7070 and a warehouse website on 7071. The both have their own databases and communicate to each other using a RESTful interface.
